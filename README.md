@@ -28,7 +28,7 @@ flowchart LR
     API -->|"Mongoose"| Database[("MongoDB")]
 ```
 
-## 🚀 Run locally
+## ⚙️ Run locally
 
 You’ll need **Node.js 22.13+**, npm, and a MongoDB instance. Run the commands from the repository root unless noted.
 
